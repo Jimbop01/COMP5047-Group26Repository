@@ -293,4 +293,71 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_FCW8suIpEfGxUIcrVYt5JA" name="accommodation office" type="_-2go0OIEEfGxUIcrVYt5JA" association="_FCVHgOIpEfGxUIcrVYt5JA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_FCXjwOIpEfGxUIcrVYt5JA" name="pass replacement charge" type="_GNKDEOIBEfGxUIcrVYt5JA" association="_FCVHgOIpEfGxUIcrVYt5JA"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_0G014ONrEfGxUIcrVYt5JA" name="Intake Parcel" node="_MbGj4OnUEfGxUIcrVYt5JA _vemKkOnOEfGxUIcrVYt5JA _eG1qAOnNEfGxUIcrVYt5JA _HnVPsOTuEfGxUIcrVYt5JA _6ezTMOTtEfGxUIcrVYt5JA _LDIdoOTtEfGxUIcrVYt5JA __Wf3YOTsEfGxUIcrVYt5JA _TCvDYOTrEfGxUIcrVYt5JA _fxJFIOTqEfGxUIcrVYt5JA _BIlncOTqEfGxUIcrVYt5JA _z6EXsOTpEfGxUIcrVYt5JA _ztdq4ORAEfGxUIcrVYt5JA _Aep3sOQ8EfGxUIcrVYt5JA _RjSYAOQpEfGxUIcrVYt5JA _l-nnQON6EfGxUIcrVYt5JA _LaO_EON5EfGxUIcrVYt5JA _5o0y8ON4EfGxUIcrVYt5JA _fNU-sOnSEfGxUIcrVYt5JA" group="_BaA-sON2EfGxUIcrVYt5JA _kBz18ONyEfGxUIcrVYt5JA">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_lQC9oOmnEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA" target="_LaO_EON5EfGxUIcrVYt5JA" source="_5o0y8ON4EfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_tPNXIOmoEfGxUIcrVYt5JA" target="_RjSYAOQpEfGxUIcrVYt5JA" source="_l-nnQON6EfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_5vox0OmoEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_ztdq4ORAEfGxUIcrVYt5JA" source="_Aep3sOQ8EfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_9GVn4OmoEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_BIlncOTqEfGxUIcrVYt5JA" source="_ztdq4ORAEfGxUIcrVYt5JA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_ooRd4OnMEfGxUIcrVYt5JA" name="no match" value="no match"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_OKWigOmpEfGxUIcrVYt5JA" target="_fxJFIOTqEfGxUIcrVYt5JA" source="_BIlncOTqEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qQ7LoOmpEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_z6EXsOTpEfGxUIcrVYt5JA" source="_ztdq4ORAEfGxUIcrVYt5JA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_7rfFkOnLEfGxUIcrVYt5JA" name="match" value="match"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_unlp4OmpEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_TCvDYOTrEfGxUIcrVYt5JA" source="_z6EXsOTpEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_zbroAOnKEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="__Wf3YOTsEfGxUIcrVYt5JA" source="_TCvDYOTrEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_34dVUOnKEfGxUIcrVYt5JA" target="_LDIdoOTtEfGxUIcrVYt5JA" source="__Wf3YOTsEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_52B1QOnKEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA" target="_6ezTMOTtEfGxUIcrVYt5JA" source="_LDIdoOTtEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Ij-QYOnLEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA" target="_HnVPsOTuEfGxUIcrVYt5JA" source="_6ezTMOTtEfGxUIcrVYt5JA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_ymLRcOnMEfGxUIcrVYt5JA" name="done" value="done"/>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_no7ZYOnPEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_vemKkOnOEfGxUIcrVYt5JA" source="_npBgAOnPEfGxUIcrVYt5JA">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_npL4EOnPEfGxUIcrVYt5JA" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_npL4EenPEfGxUIcrVYt5JA" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_fwAf4OnQEfGxUIcrVYt5JA" target="_kF7eoOnNEfGxUIcrVYt5JA" source="_eG1qAOnNEfGxUIcrVYt5JA">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_fwOiUOnQEfGxUIcrVYt5JA" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_fwOiUenQEfGxUIcrVYt5JA" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_pUbKgOnSEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA" target="_fNU-sOnSEfGxUIcrVYt5JA" source="_LaO_EON5EfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_zDAvsOnSEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA" target="_fNU-sOnSEfGxUIcrVYt5JA" source="_6ezTMOTtEfGxUIcrVYt5JA">
+      <guard xmi:type="uml:LiteralString" xmi:id="_HdNjAOnTEfGxUIcrVYt5JA" name="more parcels" value="more parcels"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_4LN_oOnSEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA" target="_l-nnQON6EfGxUIcrVYt5JA" source="_fNU-sOnSEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_6Ut0AOnYEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_MbGj4OnUEfGxUIcrVYt5JA" source="_RjSYAOQpEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_9C0ZAOnYEfGxUIcrVYt5JA" target="_MbGj4OnUEfGxUIcrVYt5JA" source="_fxJFIOTqEfGxUIcrVYt5JA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-5N58OnYEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA" target="_Aep3sOQ8EfGxUIcrVYt5JA" source="_MbGj4OnUEfGxUIcrVYt5JA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_kBz18ONyEfGxUIcrVYt5JA" name="Warden" node="_5o0y8ON4EfGxUIcrVYt5JA _LaO_EON5EfGxUIcrVYt5JA _l-nnQON6EfGxUIcrVYt5JA _fxJFIOTqEfGxUIcrVYt5JA _LDIdoOTtEfGxUIcrVYt5JA _6ezTMOTtEfGxUIcrVYt5JA _HnVPsOTuEfGxUIcrVYt5JA _fNU-sOnSEfGxUIcrVYt5JA" edge="_lQC9oOmnEfGxUIcrVYt5JA _52B1QOnKEfGxUIcrVYt5JA _Ij-QYOnLEfGxUIcrVYt5JA _pUbKgOnSEfGxUIcrVYt5JA _zDAvsOnSEfGxUIcrVYt5JA _4LN_oOnSEfGxUIcrVYt5JA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_BaA-sON2EfGxUIcrVYt5JA" name="Warden Subsystem" node="_RjSYAOQpEfGxUIcrVYt5JA _Aep3sOQ8EfGxUIcrVYt5JA _ztdq4ORAEfGxUIcrVYt5JA _z6EXsOTpEfGxUIcrVYt5JA _BIlncOTqEfGxUIcrVYt5JA _TCvDYOTrEfGxUIcrVYt5JA __Wf3YOTsEfGxUIcrVYt5JA _eG1qAOnNEfGxUIcrVYt5JA _vemKkOnOEfGxUIcrVYt5JA _MbGj4OnUEfGxUIcrVYt5JA" edge="_5vox0OmoEfGxUIcrVYt5JA _9GVn4OmoEfGxUIcrVYt5JA _qQ7LoOmpEfGxUIcrVYt5JA _unlp4OmpEfGxUIcrVYt5JA _zbroAOnKEfGxUIcrVYt5JA _no7ZYOnPEfGxUIcrVYt5JA _6Ut0AOnYEfGxUIcrVYt5JA _-5N58OnYEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_5o0y8ON4EfGxUIcrVYt5JA" name="" outgoing="_lQC9oOmnEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_LaO_EON5EfGxUIcrVYt5JA" name="Open parcel intake" incoming="_lQC9oOmnEfGxUIcrVYt5JA" outgoing="_pUbKgOnSEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_l-nnQON6EfGxUIcrVYt5JA" name="Scan parcel label" incoming="_4LN_oOnSEfGxUIcrVYt5JA" outgoing="_tPNXIOmoEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_RjSYAOQpEfGxUIcrVYt5JA" name="Extract name and room (OCR)" incoming="_tPNXIOmoEfGxUIcrVYt5JA" outgoing="_6Ut0AOnYEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Aep3sOQ8EfGxUIcrVYt5JA" name="Match against resident directory" incoming="_-5N58OnYEfGxUIcrVYt5JA" outgoing="_5vox0OmoEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_kF7eoOnNEfGxUIcrVYt5JA" name="resident data" incoming="_fwAf4OnQEfGxUIcrVYt5JA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_kF9T0OnNEfGxUIcrVYt5JA" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_ztdq4ORAEfGxUIcrVYt5JA" name="" incoming="_5vox0OmoEfGxUIcrVYt5JA" outgoing="_9GVn4OmoEfGxUIcrVYt5JA _qQ7LoOmpEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_z6EXsOTpEfGxUIcrVYt5JA" name="Log parcel as Awaiting collection" incoming="_qQ7LoOmpEfGxUIcrVYt5JA" outgoing="_unlp4OmpEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_npBgAOnPEfGxUIcrVYt5JA" name="parcel details" outgoing="_no7ZYOnPEfGxUIcrVYt5JA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_npD8QOnPEfGxUIcrVYt5JA" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_BIlncOTqEfGxUIcrVYt5JA" name="Show &quot;No match&quot; message" incoming="_9GVn4OmoEfGxUIcrVYt5JA" outgoing="_OKWigOmpEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_fxJFIOTqEfGxUIcrVYt5JA" name="Enter details manually" incoming="_OKWigOmpEfGxUIcrVYt5JA" outgoing="_9C0ZAOnYEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_TCvDYOTrEfGxUIcrVYt5JA" name="Generate pickup token" incoming="_unlp4OmpEfGxUIcrVYt5JA" outgoing="_zbroAOnKEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="__Wf3YOTsEfGxUIcrVYt5JA" name="Send pickup notification to student" incoming="_zbroAOnKEfGxUIcrVYt5JA" outgoing="_34dVUOnKEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_LDIdoOTtEfGxUIcrVYt5JA" name="Store parcel on shelf" incoming="_34dVUOnKEfGxUIcrVYt5JA" outgoing="_52B1QOnKEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_6ezTMOTtEfGxUIcrVYt5JA" name="" incoming="_52B1QOnKEfGxUIcrVYt5JA" outgoing="_Ij-QYOnLEfGxUIcrVYt5JA _zDAvsOnSEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_HnVPsOTuEfGxUIcrVYt5JA" name="" incoming="_Ij-QYOnLEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:DataStoreNode" xmi:id="_eG1qAOnNEfGxUIcrVYt5JA" name="Resident directory" outgoing="_fwAf4OnQEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_eG4GQOnNEfGxUIcrVYt5JA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_vemKkOnOEfGxUIcrVYt5JA" name="Parcel record" incoming="_no7ZYOnPEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_ven_wOnOEfGxUIcrVYt5JA" value="1"/>
+    </node>
+    <node xmi:type="uml:MergeNode" xmi:id="_fNU-sOnSEfGxUIcrVYt5JA" name="" incoming="_pUbKgOnSEfGxUIcrVYt5JA _zDAvsOnSEfGxUIcrVYt5JA" outgoing="_4LN_oOnSEfGxUIcrVYt5JA" inPartition="_kBz18ONyEfGxUIcrVYt5JA"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_MbGj4OnUEfGxUIcrVYt5JA" name="" incoming="_6Ut0AOnYEfGxUIcrVYt5JA _9C0ZAOnYEfGxUIcrVYt5JA" outgoing="_-5N58OnYEfGxUIcrVYt5JA" inPartition="_BaA-sON2EfGxUIcrVYt5JA"/>
+  </packagedElement>
 </uml:Model>

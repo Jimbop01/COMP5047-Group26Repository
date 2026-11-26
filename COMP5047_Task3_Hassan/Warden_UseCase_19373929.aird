@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <viewpoint:DAnalysis xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description" uid="_WsfSYOH4EfGxUIcrVYt5JA" selectedViews="_WsstwOH4EfGxUIcrVYt5JA _Ws2ewOH4EfGxUIcrVYt5JA _WtU_4OH4EfGxUIcrVYt5JA _Wtk3gOH4EfGxUIcrVYt5JA _WtuogOH4EfGxUIcrVYt5JA _Wt0IEOH4EfGxUIcrVYt5JA _Wt_uQOH4EfGxUIcrVYt5JA _WuHDAOH4EfGxUIcrVYt5JA _WuKtYOH4EfGxUIcrVYt5JA _WuO-0OH4EfGxUIcrVYt5JA _WuTQQOH4EfGxUIcrVYt5JA" version="15.4.1.202403191723">
   <semanticResources>Warden_UseCase_19373929.uml</semanticResources>
+  <semanticResources>pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml</semanticResources>
+  <semanticResources>pathmap://UML_PROFILES/Ecore.profile.uml</semanticResources>
+  <semanticResources>pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml</semanticResources>
+  <semanticResources>pathmap://UML_PROFILES/Standard.profile.uml</semanticResources>
+  <semanticResources>pathmap://UML_METAMODELS/UML.metamodel.uml</semanticResources>
+  <semanticResources>pathmap://UML_METAMODELS/Ecore.metamodel.uml</semanticResources>
   <ownedViews xmi:type="viewpoint:DView" uid="_WsstwOH4EfGxUIcrVYt5JA">
     <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.communication/description/papyrus_communication.odesign#//@ownedViewpoints[name='CommunicationDiagram']"/>
   </ownedViews>
